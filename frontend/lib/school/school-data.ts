@@ -22,6 +22,18 @@ export type LearningAssignment = {
     description: string;
 };
 
+export type ClassTask = {
+    id: string;
+    kind: "Homework" | "Classwork";
+    title: string;
+    subject: string;
+    classSection: string;
+    dueDate: string;
+    instructions: string;
+    teacher: string;
+    postedAt: string;
+};
+
 export type StudentMark = {
     id: string;
     student: string;
@@ -70,6 +82,8 @@ export type SchoolData = {
   staff: DirectoryRow[];
   assignments: Assignment[];
   learningAssignments: LearningAssignment[];
+  homework?: ClassTask[];
+  completedHomework?: string[];
   marks: StudentMark[];
   reviewedAssignments: string[];
   attendance: Record<string, "Present" | "Absent" | "Late">;
