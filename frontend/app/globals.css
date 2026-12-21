@@ -1,7 +1,7 @@
 @import "tailwindcss";
 @import "tw-animate-css";
 @import "shadcn/tailwind.css";
-@import "./testing.css";
+@import "./schoolos-ui.css";
 
 @custom-variant dark (&:is(.dark *));
 
