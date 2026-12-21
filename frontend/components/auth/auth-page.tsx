@@ -7,9 +7,9 @@ import { ArrowLeft, ArrowRight, LoaderCircle } from "lucide-react";
 import * as api from "@/lib/api";
 import type { LoginDto, SignupDto } from "@/lib/api";
 import { dashboardPathForRole } from "@/lib/auth";
-import { Button } from "@/components/testing/ui/button";
-import { Input } from "@/components/testing/ui/input";
-import { Brand } from "@/components/testing/shared/brand";
+import { Button } from "@/components/ui/button";
+import { Input } from "@/components/ui/input";
+import { Brand } from "@/components/SchoolOSBrand";
 import { toast } from "sonner";
 
 type AuthScreen = "login" | "register";
@@ -115,7 +115,7 @@ export function AuthPage({ initialScreen }: { initialScreen: AuthScreen }) {
   };
 
   return (
-    <div className="testing-scope">
+    <div className="schoolos-ui">
       <main className="auth-screen">
         <section className={`auth-card ${screen === "register" ? "auth-register-card" : ""}`}>
           <Brand onClick={() => router.push("/")} />

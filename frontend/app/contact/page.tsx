@@ -1,4 +1,4 @@
-import { ContactPage } from "@/components/testing/public/contact-page";
+import { ContactPage } from "@/components/public/contact-page";
 
 export default function ContactRoute() {
   return <ContactPage />;

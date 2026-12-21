@@ -8,7 +8,10 @@ export const navMap: Partial<Record<Role, [string, [string, typeof LayoutDashboa
     ["TEACHING", [["My classes & subjects", BookOpen], ["Attendance register", ClipboardCheck], ["Assignments", FileText], ["Gradebook", Activity], ["Lesson plan", BookOpen], ["Exam details", ClipboardList], ["Online classes", Users], ["Online exam", ClipboardCheck]]],
     ["SCHOOL", [["Timetable", CalendarDays], ["Homework", FileText], ["Classwork", ClipboardList], ["Announcements", Megaphone], ["Messages", Megaphone], ["Circulars", ClipboardList], ["News", Activity], ["School diary", FileText], ["Holidays", CalendarDays], ["Activity", Activity], ["Library", BookOpen]]],
   ],
-
+  Student: [
+    ["LEARNING", [["Overview", LayoutDashboard], ["Timetable & classes", CalendarDays], ["Homework", FileText], ["Classwork", ClipboardList], ["Lesson plan", BookOpen], ["Exam details", Activity], ["Online classes", Users], ["Online exam", ClipboardCheck], ["Assignments", FileText], ["Results", Activity]]],
+    ["SCHOOL", [["Attendance", ClipboardCheck], ["School diary", CalendarDays], ["Messages", Megaphone], ["Circulars", ClipboardList], ["News", Megaphone], ["Holidays", CalendarDays], ["Activity", Activity], ["Library", BookOpen], ["Route details", MoreHorizontal], ["Birthday", Users], ["Parent request", MoreHorizontal]]],
+  ],
 };
 
 export const titleMap: Record<string, string> = {

@@ -2,10 +2,10 @@
 
 import type { ReactNode } from "react";
 import { Activity, ArrowDownLeft, Menu, Users, X } from "lucide-react";
-import { Button } from "@/components/testing/ui/button";
-import { Brand } from "@/components/testing/shared/brand";
-import { navMap } from "@/lib/testing/dashboards/navigation";
-import type { Role } from "@/lib/testing/types";
+import { Button } from "@/components/ui/button";
+import { Brand } from "@/components/SchoolOSBrand";
+import { navMap } from "@/lib/dashboards/navigation";
+import type { Role } from "@/lib/types";
 
 export function WorkspaceShell({ role, schoolName, accountName, page, title, description, onNavigate, onSignOut, mobileSidebar, setMobileSidebar, children }: {
   role: Role;
@@ -27,7 +27,7 @@ export function WorkspaceShell({ role, schoolName, accountName, page, title, des
         <Brand onClick={() => onNavigate("Overview")} />
         <div className="school-select"><span><b>{schoolName}</b><small>{role} workspace</small></span></div>
       </div>
-      <nav aria-label={`${role} navigation`}>{navMap[role].map(([group, entries]) => <div className="nav-group" key={group}>
+      <nav aria-label={`${role} navigation`}>{(navMap[role] ?? []).map(([group, entries]) => <div className="nav-group" key={group}>
         <span>{group}</span>
         {entries.map(([label, Icon]) => <Button variant="ghost" key={label} className={page === label ? "active" : ""} aria-current={page === label ? "page" : undefined} onClick={() => { onNavigate(label); setMobileSidebar(false); }}><Icon aria-hidden="true" />{label}</Button>)}
       </div>)}</nav>
